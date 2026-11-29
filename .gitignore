@@ -1,8 +1,7 @@
-__pycache__/
-.pytest_cache/
-.gltest-artifacts/
-.venv/
+node_modules
+dist
 .env
-# Live-test accounts and run state (private keys!) must never be committed.
-.live/
-reports/*.json
+.env.*
+!.env.example
+*.tsbuildinfo
+coverage
